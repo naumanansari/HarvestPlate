@@ -1,0 +1,36 @@
+name: Build APK
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bundle real food photos (Wikimedia Commons) into the app
+        run: |
+          pip install pillow
+          python3 scripts/bundle_offline_images.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: photo-check
+          path: |
+            photo-check.jpg
+            photo-report.txt
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build debug APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HarvestPlate-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
