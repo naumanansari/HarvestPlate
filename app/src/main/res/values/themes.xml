@@ -1,0 +1,9 @@
+<resources>
+    <color name="olive">#2E5A2C</color>
+    <color name="ic_launcher_background">#2E5A2C</color>
+    <style name="Theme.HarvestPlate" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/olive</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">@color/olive</item>
+    </style>
+</resources>

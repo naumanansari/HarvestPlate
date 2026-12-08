@@ -1,0 +1,742 @@
+{
+ "dates": {
+  "name": "Dates",
+  "titles": [
+   "Medjool",
+   "Date palm"
+  ],
+  "query": "medjool dates"
+ },
+ "fig": {
+  "name": "Fresh figs",
+  "titles": [
+   "Common fig"
+  ],
+  "query": "Fresh figs food"
+ },
+ "dfig": {
+  "name": "Dried figs",
+  "titles": [
+   "Dried fruit",
+   "Common fig"
+  ],
+  "query": "dried figs"
+ },
+ "olive": {
+  "name": "Olives",
+  "titles": [
+   "Olive"
+  ],
+  "query": "olives bowl"
+ },
+ "oil": {
+  "name": "Extra virgin olive oil",
+  "titles": [
+   "Olive oil"
+  ],
+  "query": "Extra virgin olive oil food"
+ },
+ "loil": {
+  "name": "Mustard oil",
+  "titles": [
+   "Mustard oil"
+  ],
+  "query": "Mustard oil food"
+ },
+ "feta": {
+  "name": "Feta / white cheese",
+  "titles": [
+   "Feta"
+  ],
+  "query": "Feta / white cheese food"
+ },
+ "yog": {
+  "name": "Yogurt (plain)",
+  "titles": [
+   "Yogurt"
+  ],
+  "query": "Yogurt food"
+ },
+ "egg": {
+  "name": "Eggs",
+  "titles": [
+   "Egg as food"
+  ],
+  "query": "Eggs food"
+ },
+ "avo": {
+  "name": "Avocado",
+  "titles": [
+   "Avocado"
+  ],
+  "query": "Avocado food"
+ },
+ "walnut": {
+  "name": "Walnuts",
+  "titles": [
+   "Walnut"
+  ],
+  "query": "Walnuts food"
+ },
+ "almond": {
+  "name": "Almonds",
+  "titles": [
+   "Almond"
+  ],
+  "query": "Almonds food"
+ },
+ "pista": {
+  "name": "Pistachios",
+  "titles": [
+   "Pistachio"
+  ],
+  "query": "Pistachios food"
+ },
+ "cashew": {
+  "name": "Cashews",
+  "titles": [
+   "Cashew"
+  ],
+  "query": "Cashews food"
+ },
+ "peanut": {
+  "name": "Peanuts",
+  "titles": [
+   "Peanut"
+  ],
+  "query": "Peanuts food"
+ },
+ "pumpk": {
+  "name": "Pumpkin seeds",
+  "titles": [
+   "Pumpkin seed",
+   "Pepita"
+  ],
+  "query": "Pumpkin seeds food"
+ },
+ "flax": {
+  "name": "Flaxseed (ground)",
+  "titles": [
+   "Flax"
+  ],
+  "query": "flax seeds"
+ },
+ "chia": {
+  "name": "Chia seeds",
+  "titles": [
+   "Chia seed"
+  ],
+  "query": "Chia seeds food"
+ },
+ "sesame": {
+  "name": "Sesame seeds",
+  "titles": [
+   "Sesame"
+  ],
+  "query": "sesame seeds"
+ },
+ "raisin": {
+  "name": "Raisins",
+  "titles": [
+   "Raisin"
+  ],
+  "query": "raisins"
+ },
+ "apri": {
+  "name": "Dried apricots",
+  "titles": [
+   "Apricot"
+  ],
+  "query": "dried apricots"
+ },
+ "pom": {
+  "name": "Pomegranate",
+  "titles": [
+   "Pomegranate"
+  ],
+  "query": "Pomegranate food"
+ },
+ "banana": {
+  "name": "Banana",
+  "titles": [
+   "Banana"
+  ],
+  "query": "Banana food"
+ },
+ "mango": {
+  "name": "Mango",
+  "titles": [
+   "Mango"
+  ],
+  "query": "Mango food"
+ },
+ "guava": {
+  "name": "Guava",
+  "titles": [
+   "Common guava",
+   "Guava"
+  ],
+  "query": "Guava food"
+ },
+ "orange": {
+  "name": "Orange",
+  "titles": [
+   "Orange (fruit)"
+  ],
+  "query": "Orange food"
+ },
+ "apple": {
+  "name": "Apple",
+  "titles": [
+   "Apple"
+  ],
+  "query": "Apple food"
+ },
+ "papaya": {
+  "name": "Papaya",
+  "titles": [
+   "Papaya"
+  ],
+  "query": "Papaya food"
+ },
+ "coco": {
+  "name": "Fresh coconut",
+  "titles": [
+   "Coconut"
+  ],
+  "query": "Fresh coconut food"
+ },
+ "melon": {
+  "name": "Watermelon",
+  "titles": [
+   "Watermelon"
+  ],
+  "query": "Watermelon food"
+ },
+ "pine": {
+  "name": "Pineapple",
+  "titles": [
+   "Pineapple"
+  ],
+  "query": "Pineapple food"
+ },
+ "grape": {
+  "name": "Grapes",
+  "titles": [
+   "Grape"
+  ],
+  "query": "Grapes food"
+ },
+ "jack": {
+  "name": "Jackfruit",
+  "titles": [
+   "Jackfruit"
+  ],
+  "query": "Jackfruit food"
+ },
+ "lentil": {
+  "name": "Lentils",
+  "titles": [
+   "Lentil"
+  ],
+  "query": "red lentils"
+ },
+ "chick": {
+  "name": "Chickpeas",
+  "titles": [
+   "Chickpea"
+  ],
+  "query": "chickpeas"
+ },
+ "bean": {
+  "name": "Black beans",
+  "titles": [
+   "Black turtle bean"
+  ],
+  "query": "black beans"
+ },
+ "oats": {
+  "name": "Oats",
+  "titles": [
+   "Rolled oats",
+   "Oat"
+  ],
+  "query": "rolled oats"
+ },
+ "millet": {
+  "name": "Millet (bajra, ragi)",
+  "titles": [
+   "Pearl millet",
+   "Finger millet"
+  ],
+  "query": "pearl millet grain"
+ },
+ "quinoa": {
+  "name": "Quinoa",
+  "titles": [
+   "Quinoa"
+  ],
+  "query": "Quinoa food"
+ },
+ "tofu": {
+  "name": "Tofu (calcium-set)",
+  "titles": [
+   "Tofu"
+  ],
+  "query": "Tofu food"
+ },
+ "spin": {
+  "name": "Spinach",
+  "titles": [
+   "Spinach"
+  ],
+  "query": "Spinach food"
+ },
+ "kale": {
+  "name": "Kale / sukuma",
+  "titles": [
+   "Kale"
+  ],
+  "query": "Kale / sukuma food"
+ },
+ "broc": {
+  "name": "Broccoli",
+  "titles": [
+   "Broccoli"
+  ],
+  "query": "Broccoli food"
+ },
+ "tom": {
+  "name": "Tomato",
+  "titles": [
+   "Tomato"
+  ],
+  "query": "Tomato food"
+ },
+ "carrot": {
+  "name": "Carrot",
+  "titles": [
+   "Carrot"
+  ],
+  "query": "Carrot food"
+ },
+ "okra": {
+  "name": "Okra (bhindi)",
+  "titles": [
+   "Okra"
+  ],
+  "query": "Okra food"
+ },
+ "swpot": {
+  "name": "Sweet potato",
+  "titles": [
+   "Sweet potato"
+  ],
+  "query": "Sweet potato food"
+ },
+ "moringa": {
+  "name": "Moringa leaves",
+  "titles": [
+   "Moringa oleifera"
+  ],
+  "query": "Moringa leaves food"
+ },
+ "sardine": {
+  "name": "Sardines",
+  "titles": [
+   "Sardine",
+   "Sardines as food"
+  ],
+  "query": "Sardines food"
+ },
+ "salmon": {
+  "name": "Salmon",
+  "titles": [
+   "Salmon as food"
+  ],
+  "query": "Salmon food"
+ },
+ "mack": {
+  "name": "Mackerel",
+  "titles": [
+   "Atlantic mackerel"
+  ],
+  "query": "Mackerel food"
+ },
+ "milk": {
+  "name": "Milk",
+  "titles": [
+   "Milk"
+  ],
+  "query": "Milk food"
+ },
+ "honey": {
+  "name": "Honey",
+  "titles": [
+   "Honey"
+  ],
+  "query": "Honey food"
+ },
+ "goil": {
+  "name": "Groundnut oil",
+  "titles": [
+   "Peanut oil"
+  ],
+  "query": "Groundnut oil food"
+ },
+ "straw": {
+  "name": "Strawberries",
+  "titles": [
+   "Strawberry",
+   "Garden strawberry"
+  ],
+  "query": "Strawberries food"
+ },
+ "blue": {
+  "name": "Blueberries",
+  "titles": [
+   "Blueberry"
+  ],
+  "query": "Blueberries food"
+ },
+ "kiwi": {
+  "name": "Kiwi",
+  "titles": [
+   "Kiwifruit"
+  ],
+  "query": "Kiwi food"
+ },
+ "lemon": {
+  "name": "Lemon",
+  "titles": [
+   "Lemon"
+  ],
+  "query": "Lemon food"
+ },
+ "amla": {
+  "name": "Amla (Indian gooseberry)",
+  "titles": [
+   "Phyllanthus emblica"
+  ],
+  "query": "amla fruit"
+ },
+ "cauli": {
+  "name": "Cauliflower",
+  "titles": [
+   "Cauliflower"
+  ],
+  "query": "Cauliflower food"
+ },
+ "cuc": {
+  "name": "Cucumber",
+  "titles": [
+   "Cucumber"
+  ],
+  "query": "Cucumber food"
+ },
+ "beet": {
+  "name": "Beetroot",
+  "titles": [
+   "Beetroot"
+  ],
+  "query": "Beetroot food"
+ },
+ "karela": {
+  "name": "Bitter gourd",
+  "titles": [
+   "Momordica charantia"
+  ],
+  "query": "Bitter gourd food"
+ },
+ "brinjal": {
+  "name": "Eggplant (brinjal)",
+  "titles": [
+   "Eggplant"
+  ],
+  "query": "Eggplant food"
+ },
+ "cabbage": {
+  "name": "Cabbage",
+  "titles": [
+   "Cabbage"
+  ],
+  "query": "Cabbage food"
+ },
+ "pepper": {
+  "name": "Bell pepper (capsicum)",
+  "titles": [
+   "Bell pepper"
+  ],
+  "query": "Bell pepper food"
+ },
+ "sunfl": {
+  "name": "Sunflower seeds",
+  "titles": [
+   "Sunflower seed"
+  ],
+  "query": "Sunflower seeds food"
+ },
+ "brice": {
+  "name": "Brown rice",
+  "titles": [
+   "Brown rice"
+  ],
+  "query": "brown rice"
+ },
+ "wheat": {
+  "name": "Whole wheat (atta)",
+  "titles": [
+   "Whole wheat flour",
+   "Atta flour"
+  ],
+  "query": "whole wheat flour"
+ },
+ "chicken": {
+  "name": "Chicken",
+  "titles": [
+   "Chicken as food"
+  ],
+  "query": "Chicken food"
+ },
+ "turmeric": {
+  "name": "Turmeric",
+  "titles": [
+   "Turmeric"
+  ],
+  "query": "turmeric powder"
+ },
+ "ginger": {
+  "name": "Ginger",
+  "titles": [
+   "Ginger"
+  ],
+  "query": "ginger root"
+ },
+ "garlic": {
+  "name": "Garlic",
+  "titles": [
+   "Garlic"
+  ],
+  "query": "garlic bulbs"
+ },
+ "cinn": {
+  "name": "Cinnamon",
+  "titles": [
+   "Cinnamon"
+  ],
+  "query": "cinnamon sticks"
+ },
+ "bpep": {
+  "name": "Black pepper",
+  "titles": [
+   "Black pepper"
+  ],
+  "query": "black peppercorns"
+ },
+ "cumin": {
+  "name": "Cumin",
+  "titles": [
+   "Cumin"
+  ],
+  "query": "cumin seeds"
+ },
+ "methi": {
+  "name": "Fenugreek seeds",
+  "titles": [
+   "Fenugreek"
+  ],
+  "query": "fenugreek seeds"
+ },
+ "mint": {
+  "name": "Mint",
+  "titles": [
+   "Mentha"
+  ],
+  "query": "mint leaves"
+ },
+ "coriander": {
+  "name": "Coriander leaves",
+  "titles": [
+   "Coriander"
+  ],
+  "query": "coriander leaves"
+ },
+ "kinnow": {
+  "name": "Kinnow / mandarin",
+  "titles": [
+   "Kinnow",
+   "Mandarin orange"
+  ],
+  "query": "kinnow"
+ },
+ "jamun": {
+  "name": "Jamun (Java plum)",
+  "titles": [
+   "Syzygium cumini"
+  ],
+  "query": "jamun fruit"
+ },
+ "lychee": {
+  "name": "Lychee",
+  "titles": [
+   "Lychee"
+  ],
+  "query": "Lychee food"
+ },
+ "turnip": {
+  "name": "Turnip (shalgam)",
+  "titles": [
+   "Turnip"
+  ],
+  "query": "Turnip food"
+ },
+ "lauki": {
+  "name": "Bottle gourd (lauki)",
+  "titles": [
+   "Calabash"
+  ],
+  "query": "bottle gourd"
+ },
+ "methil": {
+  "name": "Fenugreek leaves (methi)",
+  "titles": [
+   "Fenugreek"
+  ],
+  "query": "fenugreek leaves"
+ },
+ "prune": {
+  "name": "Prunes (aloo bukhara)",
+  "titles": [
+   "Prune"
+  ],
+  "query": "Prunes food"
+ },
+ "cranb": {
+  "name": "Dried cranberries",
+  "titles": [
+   "Cranberry"
+  ],
+  "query": "dried cranberries"
+ },
+ "mulb": {
+  "name": "Dried mulberries (shahtoot)",
+  "titles": [
+   "Morus alba",
+   "Mulberry"
+  ],
+  "query": "dried mulberries"
+ },
+ "barley": {
+  "name": "Barley (jau)",
+  "titles": [
+   "Barley"
+  ],
+  "query": "pearl barley grains"
+ },
+ "jowar": {
+  "name": "Sorghum (jowar)",
+  "titles": [
+   "Sorghum bicolor",
+   "Sorghum"
+  ],
+  "query": "sorghum grain"
+ },
+ "basmati": {
+  "name": "White basmati rice",
+  "titles": [
+   "Basmati"
+  ],
+  "query": "White basmati rice food"
+ },
+ "moong": {
+  "name": "Moong daal",
+  "titles": [
+   "Mung bean"
+  ],
+  "query": "moong dal"
+ },
+ "maash": {
+  "name": "Maash daal (urad)",
+  "titles": [
+   "Vigna mungo"
+  ],
+  "query": "urad dal"
+ },
+ "rajma": {
+  "name": "Kidney beans (rajma)",
+  "titles": [
+   "Kidney bean"
+  ],
+  "query": "Kidney beans food"
+ },
+ "soy": {
+  "name": "Soybeans",
+  "titles": [
+   "Soybean"
+  ],
+  "query": "soybeans"
+ },
+ "sprout": {
+  "name": "Mung bean sprouts",
+  "titles": [
+   "Bean sprout"
+  ],
+  "query": "mung bean sprouts"
+ },
+ "paneer": {
+  "name": "Paneer (cottage cheese)",
+  "titles": [
+   "Paneer"
+  ],
+  "query": "paneer cubes"
+ },
+ "kefir": {
+  "name": "Kefir",
+  "titles": [
+   "Kefir"
+  ],
+  "query": "Kefir food"
+ },
+ "ghee": {
+  "name": "Desi ghee",
+  "titles": [
+   "Ghee"
+  ],
+  "query": "ghee"
+ },
+ "rohu": {
+  "name": "River fish (rohu / carp)",
+  "titles": [
+   "Rohu"
+  ],
+  "query": "rohu fish"
+ },
+ "sesoil": {
+  "name": "Sesame oil",
+  "titles": [
+   "Sesame oil"
+  ],
+  "query": "Sesame oil food"
+ },
+ "cocoil": {
+  "name": "Coconut oil",
+  "titles": [
+   "Coconut oil"
+  ],
+  "query": "Coconut oil food"
+ },
+ "sunoil": {
+  "name": "Sunflower oil",
+  "titles": [
+   "Sunflower oil"
+  ],
+  "query": "Sunflower oil food"
+ },
+ "kalonji": {
+  "name": "Nigella seeds (kalonji)",
+  "titles": [
+   "Nigella sativa"
+  ],
+  "query": "nigella sativa seeds"
+ }
+}

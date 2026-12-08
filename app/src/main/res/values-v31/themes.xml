@@ -1,0 +1,10 @@
+<resources>
+    <!-- Android 12+ launch screen: olive background with the harvest-bowl icon -->
+    <style name="Theme.HarvestPlate" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/olive</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">@color/olive</item>
+        <item name="android:windowSplashScreenBackground">@color/olive</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>
